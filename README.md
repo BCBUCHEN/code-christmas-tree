@@ -121,7 +121,7 @@ python3 tests/smoke.py
 
 也可以直接访问 GitHub Pages 部署的版本（功能和本地打开一致，摄像头需要 HTTPS + 授权）：
 
-👉 **[在线体验](https://arryworld.github.io/code-christmas-tree/)**
+👉 **[在线体验](https://bcbuchen.github.io/code-christmas-tree/)**
 
 > 这是**定制面板**本体。要发给别人当礼物，请先用它导出一份 `Christmas_Gift.html`，那个文件才是纯净的观看版。
 
