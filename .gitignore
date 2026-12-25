@@ -1,0 +1,5 @@
+.DS_Store
+*.html.tmp
+Christmas_Gift.html
+test-results/
+__pycache__/
